@@ -3,7 +3,7 @@ title: 'Swan Song'
 authors: ['Robert McCammon']
 date: '2026-09-15'
 display: true
-read: false
+read: true
 ---
 
-Wanted something a bit grittier post-apoc and yeah this has it. So far i'm confused about what type of story this is and i think i like that.
+This one was gritty and post-apocalyptic and yet, had a mystery that slowly unfolded throughout the book. It was at times tough to get through for me with a lot of violence. Overall, it was a rewarding story.
